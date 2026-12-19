@@ -21,3 +21,8 @@ Week09 - Archive Service Design
 * Client Packet PDF (https://github.com/LB-Anonymous/CIT140-Portfolio/blob/main/Week09/artifact/Client_Packet.pdf)
 * Editable Design [HTML Format] (https://github.com/LB-Anonymous/CIT140-Portfolio/blob/main/Week09/artifact/Week09.drawio)
 * Mission Receipt PDF (https://github.com/LB-Anonymous/CIT140-Portfolio/blob/main/Week09/receipt/Week09_Mission_Receipt.pdf)
+
+Week10-11 - Safeguards & Acceptance Testing
+* Design Review Sheet PDF (https://github.com/LB-Anonymous/CIT140-Portfolio/blob/main/Week10-11/artifact/Design_Review_Packet.pdf)
+* WK9 Editable Design [HTML] (https://github.com/LB-Anonymous/CIT140-Portfolio/blob/main/Week10-11/artifact/Week10-11.drawio)
+* 
