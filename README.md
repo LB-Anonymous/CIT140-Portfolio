@@ -25,4 +25,4 @@ Week09 - Archive Service Design
 Week10-11 - Safeguards & Acceptance Testing
 * Design Review Sheet PDF (https://github.com/LB-Anonymous/CIT140-Portfolio/blob/main/Week10-11/artifact/Design_Review_Packet.pdf)
 * WK9 Editable Design [HTML] (https://github.com/LB-Anonymous/CIT140-Portfolio/blob/main/Week10-11/artifact/Week10-11.drawio)
-* 
+* Design Review Sheet [HTML] (https://github.com/LB-Anonymous/CIT140-Portfolio/blob/main/Week10-11/artifact/Barajas_Luis_CIT140_Design_Review.html)
