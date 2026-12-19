@@ -32,4 +32,4 @@ FINAL
 * Final Presentation PDF (https://github.com/LB-Anonymous/CIT140-Portfolio/blob/main/FINAL/CIT-140%20Final%20Presentation.pdf)
 * Final Presentation Transcript PDF (https://github.com/LB-Anonymous/CIT140-Portfolio/blob/main/FINAL/Final%20Presentation%20Transcript.pdf)
 * Final Presentation Recording MP4 (https://github.com/LB-Anonymous/CIT140-Portfolio/blob/main/FINAL/CIT-140%20Final%20Presentation%20Recording.mp4)
-* 
+* FINAL Receipt (https://github.com/LB-Anonymous/CIT140-Portfolio/blob/main/FINAL/CIT140-Final-Receipt.pdf)
